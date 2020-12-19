@@ -18,6 +18,10 @@ You can update your game by **either**:
 
 ![](https://images2.imgbox.com/b2/d9/T6hdkgQ8_o.png)
 
+Following this solution, you will want to copy over your charts, config, and scores if this is not your first time installing USC:
+
+![](https://images2.imgbox.com/de/92/ZdbD2Lau_o.png)
+
 If after following either solution, you encounter this message when opening your game:
 * `The code execution cannot proceed because VCRUNTIME149_1.dll was not found. Reinstalling the program may fix this problem.`
 
