@@ -23,7 +23,7 @@ Following this solution, you will want to copy over your charts, config, and sco
 ![](https://images2.imgbox.com/de/92/ZdbD2Lau_o.png)
 
 ###### If after following either solution, you encounter this message when opening your game:
-* `The code execution cannot proceed because VCRUNTIME149_1.dll was not found. Reinstalling the program may fix this problem.`
+* `The code execution cannot proceed because VCRUNTIME140_1.dll was not found. Reinstalling the program may fix this problem.`
 
 Head to this Microsoft support page [**here**](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), and download and install the following:
 
