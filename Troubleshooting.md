@@ -5,7 +5,7 @@ The following error messages may appear if your USC version is out-of-date:
 * `settingswheel.lua: No such file or directory`
 
 ## Solutions
-You can update your game by **either**:
+###### You can update your game by **either**:
 * Running `updater.exe` in your USC folder:
 
 ![](https://images2.imgbox.com/cb/00/r4PLZPVm_o.png)
@@ -22,7 +22,7 @@ Following this solution, you will want to copy over your charts, config, and sco
 
 ![](https://images2.imgbox.com/de/92/ZdbD2Lau_o.png)
 
-If after following either solution, you encounter this message when opening your game:
+###### If after following either solution, you encounter this message when opening your game:
 * `The code execution cannot proceed because VCRUNTIME149_1.dll was not found. Reinstalling the program may fix this problem.`
 
 Head to this Microsoft support page [**here**](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), and download and install the following:
