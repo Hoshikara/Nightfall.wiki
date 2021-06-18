@@ -13,6 +13,8 @@ Please make sure your game is up-to-date by either:
 ![](https://images2.imgbox.com/b2/d9/T6hdkgQ8_o.png)
 
 # Installation
+**NOTE:** The `master` branch has been renamed to `main` so it is fine if your folder is called `Nightfall-main` instead of `Nightfall-master`
+
 1. Download this repository as a `.zip` file
 
 ![](https://images2.imgbox.com/d8/bc/unC9Zbd2_o.png)
