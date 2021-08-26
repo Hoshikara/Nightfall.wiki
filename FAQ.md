@@ -12,13 +12,6 @@ This skin supports portrait orientation as of [`1.1.0`](https://github.com/Hoshi
 
 ***
 
-### What do these smaller numbers on the results screen mean?  
-![beststats](https://images2.imgbox.com/b4/43/8qEZJxsx_o.png)
-
-These represent the best obtained for each corresponding stat, gathered from **all** of your scores. The values can be hovered over with your mouse to select the score from the score list that the stat belongs to.
-
-***
-
 ### How can I change the thickness of the buttons?
 In USC's settings under the `Visual` tab is a setting called `Distant button scale`; change the value of this setting.
 
