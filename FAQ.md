@@ -43,3 +43,7 @@ Only charts that exist in folders with names that contain either `SDVX` or `SOUN
 
 If you happened to remove all songs from their folders after downloading, one solution is to create and place all songs in a folder named `SDVX`.
 
+***
+
+### Still having questions?
+Open a new issue for this repository [here](https://github.com/Hoshikara/Nightfall/issues/new) or contact me on Discord: hoshikara
