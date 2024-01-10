@@ -3,17 +3,10 @@ This skin supports portrait orientation as of [`1.1.0`](https://github.com/Hoshi
 
 ***
 
-### What do these things on the song select jacket mean?  
-![jacket](https://images2.imgbox.com/e2/5c/BgSO31qU_o.png)
-
-- Top left: the breakpoint if the chart is in your top 50 plays which is determined by volforce (read about this [here](https://bemaniwiki.com/index.php?SOUND%20VOLTEX%20EXCEED%20GEAR/VOLFORCE#VOLFORCE))
-- Top right: the ranking of the chart if it is in your top 50 plays; your full list can be found in the `Player Info` screen accessible in the main menu
-- Bottom: a graph that represents the chart's buttons per second (does not include holds or lasers) along with the peak buttons per second chart
-
-***
-
 ### How can I change the thickness of the buttons?
-In USC's settings under the `Visual` tab is a setting called `Distant button scale`; change the value of this setting.
+`Settings` > `Visual` > `Distant button scale`
+
+The recommended value for this skin is `1.8`.
 
 ***
 
@@ -23,20 +16,20 @@ Be advised that gameplay elements may not appear as intended against a non-black
 
 ***
 
-### How can I change my laser colors?
-You cannot change laser colors using USC's built-in laser color picker. This is purely a design decision to utilize better looking laser shaders/textures.  
-Instead, inside the `textures` folder is a folder named `laser_colors`; follow the instructions located inside this folder. Any colors not available here will have to be created by you using an image editor.
+### How can I change the colors of the hit beams/lane lights?
+Modify the `scorehit.png` image located inside the `textures` folder using an image editor.
 
 ***
 
-### How can I change the colors of the hit beams/lane lights?
-Inside the `textures` folder is an image named `hitcolors`. This is a `4x1` px image where each pixel from left to right corresponds to `MISS`, `NEAR`, `CRITICAL`, and `IDLE` (button pressed with no object to be hit). Any of these pixels must be changed with an image editor.
+### The rainbow hit beam is shown for both `S-Critical` and `Critical` judgements, how can I make them separate?
+
+Separate hit beam colors are only available when using the `develop` build of USC which can be downloaded [here](https://builds.drewol.me/develop/Game). You can copy over the game executable from the new game folder is avoid losing data.
 
 ***
 
 ### My volforce is at stuck at 0/does not increase after completing charts, how can I fix this?
 Only charts that exist in folders with names that contain either `SDVX` or `SOUND VOLTEX` (case insensitive) will count towards your volforce.  
-- Examples of valid folder names:  
+- Examples of valid folder names:
 `SOUND VOLTEX EXCEED GEAR`  
 `SDVX EXCEED GEAR`  
 `SDVX 6 EXCEED GEAR`  
@@ -47,4 +40,6 @@ Only charts that exist in folders with names that contain either `SDVX` or `SOUN
 `SOUNDVOLTEX EXCEED GEAR`  
 `6 EXCEED GEAR`  
 `VI EXCEED GEAR`  
+
+If you happened to remove all songs from their folders after downloading, one solution is to create and place all songs in a folder named `SDVX`.
 
