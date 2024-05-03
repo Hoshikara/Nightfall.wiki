@@ -18,7 +18,7 @@ Modify the `scorehit.png` image located inside the `textures` folder using an im
 
 
 ## How can I change my profile picture?
-Replace the image `avatar.png` located at `Nightfall/textures/gameplay/`. The new image must be either `PNG` or `JPEG` format.
+Replace the image `avatar.png` located inside the `/textures/gameplay` folder. The new image must be either `PNG` or `JPEG` format.
 
 ## The rainbow hit beam is shown for both `S-Critical` and `Critical` judgements, how can I make them separate?
 
