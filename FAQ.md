@@ -17,6 +17,9 @@ Be advised that gameplay elements may not appear as intended against a non-black
 Modify the `scorehit.png` image located inside the `textures` folder using an image editor.
 
 
+## How can I change my profile picture?
+Replace the image `avatar.png` located at `Nightfall/textures/gameplay/`. The new image must be either `PNG` or `JPEG` format.
+
 ## The rainbow hit beam is shown for both `S-Critical` and `Critical` judgements, how can I make them separate?
 
 Separate hit beam colors are only available when using the `develop` build of USC which can be downloaded [here](https://builds.drewol.me/develop/Game). You can copy over the game executable from the new game folder is avoid losing data.
