@@ -5,7 +5,7 @@ This skin supports portrait orientation as of [`1.1.0`](https://github.com/Hoshi
 ## How can I change the thickness of the buttons?
 `Settings` > `Visual` > `Distant button scale`
 
-The recommended value for this skin is `1.8`.
+The recommended value for this skin is `1.8 - 2.2`.
 
 
 ## How can I enable backgrounds?
