@@ -1,10 +1,30 @@
-## Issues
+# Failed to load vertex shader
+This error occurs when a nested folder is created during extraction of the skin.
+
+The folder structure should be as follows:
+
+```
+USC > skins > Nightfall > ...skin files (audio, backgrounds, fonts, etc. folders)
+              ^^^^^^^^^
+```
+
+If instead the folder structure is as follows, remove the nested `Nightfall` folder:
+
+```
+USC > skins > Nightfall > Nightfall > ...skin files (audio, backgrounds, fonts, etc. folders)
+              ^^^^^^^^^^^^^^^^^^^^^
+```
+
+For proper installation, please see the [installation guide](https://www.youtube.com/watch?v=Hqxcwzge06I).
+
+
+# Game not updated
 The following error messages may appear if your USC version is out-of-date:
 * `gameplay.lua: Attempt to perform arithmetic on a nil value (field 'xOffset')`
 * `common.lua: No such file or directory`
 * `settingswheel.lua: No such file or directory`
 
-## Solutions
+## Solution
 ###### You can update your game by **either**:
 * Running `updater.exe` in your USC folder:
 
