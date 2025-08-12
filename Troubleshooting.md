@@ -49,7 +49,7 @@ Head to this Microsoft support page [**here**](https://support.microsoft.com/en-
 
 ![](https://images2.imgbox.com/fb/6d/bEJ0YzQe_o.png)
 
-## Still having trouble?
+# Still having trouble?
 Open a new issue for this repository [here](https://github.com/Hoshikara/Nightfall/issues/new) or contact me on Discord: hoshikara
 
 
